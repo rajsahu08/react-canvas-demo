@@ -9,15 +9,14 @@ function App() {
   const wrapperRef = useRef(null);
   const [canvasDimensions, setCanvasDimensions] = React.useState({ width: 800, height: 600 });
 
-  // Handle responsive canvas sizing
+
   const resizeCanvas = () => {
     if (!wrapperRef.current || !fabricCanvas.current) return;
 
     const wrapper = wrapperRef.current;
-    const availableWidth = wrapper.offsetWidth - 70; // Account for padding
+    const availableWidth = wrapper.offsetWidth - 70;
     const maxHeight = window.innerHeight * 0.7;
 
-    // Maintain 4:3 aspect ratio
     let width = Math.min(availableWidth, 800);
     let height = (width * 3) / 4;
 
@@ -167,7 +166,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>Fabric.js v6 Editor</h1>
+      <h1>Demo</h1>
 
       <div className="toolbar">
         <input
