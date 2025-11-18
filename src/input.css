@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global body */
+body {
+  @apply min-h-screen bg-gradient-to-br from-[#0a1929] to-[#1a2332] font-sans antialiased;
+}
+
+/* Code blocks (optional if you want to keep the old styling) */
+code {
+  @apply font-mono;
+}
